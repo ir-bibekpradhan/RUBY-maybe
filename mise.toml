@@ -1,2 +1,2 @@
 [tools]
-ruby = "3.4.1"  # Match your .ruby-version
+ruby = "3.4.13"  # Match your .ruby-version
