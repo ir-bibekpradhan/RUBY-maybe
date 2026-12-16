@@ -27,7 +27,6 @@ jobs:
       - name: Set up Ruby with caching
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.4.13'
           bundler-cache: true
 
       - name: Show installed gems
